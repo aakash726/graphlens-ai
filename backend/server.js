@@ -15,6 +15,10 @@ const port = Number(process.env.PORT || 4000);
 app.use(cors());
 app.use(express.json());
 
+app.get('/', (req, res) => {
+  res.send('GraphLens Backend is Running 🚀');
+});
+
 app.use('/health', healthRoutes);
 app.use('/graph', graphRoutes);
 app.use('/query', queryRoutes);
